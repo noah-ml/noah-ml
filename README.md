@@ -1,21 +1,19 @@
 <h1 align="center">Noah Lorch</h1>
 
 <p align="center">
-  <b>Biomedical AI · Computer Vision · Medical Imaging</b><br/>
+  <b>AI / ML Engineer · LLM Applications · Computer Vision</b><br/>
   MSc Biomedical Engineering · TU Berlin
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/noah-lorch"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://doi.org/10.5281/zenodo.22704988"><img src="https://img.shields.io/badge/Thesis_code-Zenodo-1682D4?style=flat-square&logo=doi&logoColor=white" alt="Thesis code on Zenodo"/></a>
-  <a href="https://doi.org/10.5281/zenodo.22704688"><img src="https://img.shields.io/badge/Models_%26_data-Zenodo-1682D4?style=flat-square&logo=doi&logoColor=white" alt="Models and data on Zenodo"/></a>
 </p>
 
 <br/>
 
-I build deep learning pipelines for medical imaging. My focus is robustness: what a model does when the image in front of it is noisier, blurrier or more compressed than the ones it was trained on.
+I build AI applications and take them all the way to production: LLM-powered products, computer vision systems, and the models underneath them. That includes the parts that make them usable: latency, tests, evals and cost.
 
-For my MSc thesis, in cooperation with the Physikalisch-Technische Bundesanstalt (PTB), I measured how five kinds of image quality degradation change the predictions of mammography classifiers, across 20,000 DICOM images and three architectures.
+Recent work covers a real-time voice agent built on LLMs, vision for a robot arm, and research on how robust deep learning models stay when their input data gets worse.
 
 <br/>
 
@@ -24,25 +22,38 @@ For my MSc thesis, in cooperation with the Physikalisch-Technische Bundesanstalt
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/noah-ml/mammo-iq-metrics">mammo-iq-metrics</a></h3>
-      <p>Image quality metrics and degradation pipeline behind my thesis. Noise, motion blur, contrast, JPEG 2000 and resolution loss at six calibrated severities each, measured on fixed ROIs.</p>
+      <h3>Mila · AI voice agent</h3>
+      <p>Browser-based voice agent that holds structured interviews in German or English. Streams speech-to-text → Claude → text-to-speech, while a second model updates a checklist in the background and saves the result with a tool call.</p>
       <p>
-        <code>20k DICOMs</code> <code>31 variants / image</code> <code>9 models</code><br/>
-        Results reproduce from the released predictions, no GPU needed.
+        <code>~1.8 s response</code> <code>115 tests</code> <code>deployed</code><br/>
+        FastAPI · WebSockets · Docker · Render · Cloudflare D1
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/noah-ml/mammo-convnext-birads45">mammo-convnext-birads45</a></h3>
-      <p>ConvNeXt-Tiny classifier for suspicious findings (BI-RADS 4+5 vs. 1–3) on VinDr-Mammo, with two-phase fine-tuning and class-imbalance handling.</p>
+      <h3>PAROL6 robot arm vision</h3>
+      <p>Computer vision for a PAROL6 6-DOF robot arm: YOLO object detection connected to ROS 2, so the arm can locate and grasp objects on its own.</p>
       <p>
-        <code>AUC 0.84</code> <code>Spec. 0.92</code> <code>1024×384 input</code><br/>
-        Official test split, 4,000 images at 5% prevalence.
+        <code>YOLO</code> <code>ROS 2</code> <code>6-DOF</code><br/>
+        Object detection · robot integration · autonomous grasping
       </p>
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
-      <b>6-DOF robotic arm</b> &nbsp;·&nbsp; ROS 2 and YOLO-based object detection for autonomous grasping.
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/noah-ml/mammo-iq-metrics">mammo-iq-metrics</a></h3>
+      <p>MSc thesis with PTB: how much do deep learning classifiers degrade when image quality drops? Noise, blur, contrast, compression and resolution loss at six severities, on 20,000 mammograms.</p>
+      <p>
+        <code>9 models</code> <code>31 variants / image</code> <code>reproducible</code><br/>
+        <a href="https://doi.org/10.5281/zenodo.22704988">Code</a> and <a href="https://doi.org/10.5281/zenodo.22704688">models & data</a> on Zenodo
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/noah-ml/mammo-convnext-birads45">mammo-convnext-birads45</a></h3>
+      <p>ConvNeXt-Tiny image classifier fine-tuned in two phases, with sampling and loss weighting for a heavily imbalanced dataset (5% positives).</p>
+      <p>
+        <code>AUC 0.84</code> <code>Spec. 0.92</code> <code>PyTorch</code><br/>
+        Evaluated on the official VinDr-Mammo test split
+      </p>
     </td>
   </tr>
 </table>
@@ -53,12 +64,14 @@ For my MSc thesis, in cooperation with the Physikalisch-Technische Bundesanstalt
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Ctensorflow%2Csklearn%2Copencv%2Cdocker%2Clinux%2Cgit%2Cros%2Clatex&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Ctensorflow%2Csklearn%2Copencv%2Cdocker%2Clinux%2Cgit%2Cros%2Clatex&theme=light" />
-    <img src="https://skillicons.dev/icons?i=py%2Cpytorch%2Ctensorflow%2Csklearn%2Copencv%2Cdocker%2Clinux%2Cgit%2Cros%2Clatex&theme=dark" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV, Docker, Linux, Git, ROS, LaTeX" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Ctensorflow%2Csklearn%2Copencv%2Cfastapi%2Cdocker%2Ccloudflare%2Csqlite%2Cros%2Clinux%2Cgit&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Ctensorflow%2Csklearn%2Copencv%2Cfastapi%2Cdocker%2Ccloudflare%2Csqlite%2Cros%2Clinux%2Cgit&theme=light" />
+    <img src="https://skillicons.dev/icons?i=py%2Cpytorch%2Ctensorflow%2Csklearn%2Copencv%2Cfastapi%2Cdocker%2Ccloudflare%2Csqlite%2Cros%2Clinux%2Cgit&theme=dark" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV, FastAPI, Docker, Cloudflare, SQLite, ROS, Linux, Git" />
   </picture>
 </p>
 
-**Also:** Weights & Biases · Hydra · pydicom · scikit-image · SLURM / HPC · SQL
+**LLM apps:** Claude API · tool use · structured outputs · streaming · speech-to-text and text-to-speech (Deepgram, ElevenLabs) · evals
 
-**Domain:** medical imaging · DICOM · mammography · image quality assessment · model robustness and calibration
+**ML & vision:** YOLO · ConvNeXt / ResNet / EfficientNet · Weights & Biases · Hydra · SLURM / HPC
+
+**Shipping:** Docker · Render · Cloudflare D1 · pytest · end-to-end browser tests
