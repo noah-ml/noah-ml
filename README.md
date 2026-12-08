@@ -58,11 +58,11 @@ Recent work covers a real-time voice agent built on LLMs, vision for a robot arm
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/noah-ml/trustrag">TrustRAG</a></h3>
-      <p>Local RAG for large PDFs: finds every page containing a phrase, and answers questions with a local LLM (Ollama). Each answer is checked automatically: any passage the model presents as a quote must appear word for word in the retrieved pages, so reworded or invented quotes get flagged.</p>
+      <h3>TrustRAG · local RAG agent for PDFs</h3>
+      <p>Built a RAG agent that searches large PDF documents for text passages and phrases, retrieves the relevant pages and writes the answer with a local LLM served by Ollama. Documents never leave the machine, so it works for confidential files.</p>
       <p>
-        <code>retrieval hit@6 10/10</code> <code>32 tests</code> <code>runs offline</code><br/>
-        Ollama · SQLite FTS5 / BM25 · pypdf · pytest
+        <code>RAG</code> <code>local LLM</code> <code>large PDFs</code><br/>
+        Python · Ollama · Llama 3.2 · PDF text extraction · retrieval
       </p>
     </td>
     <td width="50%" valign="top">
@@ -93,3 +93,5 @@ Recent work covers a real-time voice agent built on LLMs, vision for a robot arm
 **ML & vision:** YOLO · ConvNeXt / ResNet / EfficientNet · Weights & Biases · Hydra · SLURM / HPC
 
 **Shipping:** Docker · Render · Cloudflare D1 · pytest · end-to-end browser tests
+
+**AI-assisted engineering:** Claude Code · gstack · pstack · spec-kit · PRD skill · Playwright MCP
