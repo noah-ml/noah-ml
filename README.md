@@ -94,4 +94,4 @@ Recent work covers a real-time voice agent built on LLMs, vision for a robot arm
 
 **Shipping:** Docker · Render · Cloudflare D1 · pytest · end-to-end browser tests
 
-**AI-assisted engineering:** Claude Code · gstack · pstack · spec-kit · PRD skill · Playwright MCP · Mobbin MCP · Figma · Arize-Phoenix · Napkin · Ponytail · Elephant Goldfish
+**AI-assisted engineering:** Claude Code · gstack · pstack · spec-kit · PRD skill · Playwright MCP · Mobbin MCP · Figma · Arize-Phoenix · Napkin · Ponytail · Elephant Goldfish · REA
