@@ -57,7 +57,15 @@ Recent work covers a real-time voice agent built on LLMs, vision for a robot arm
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/noah-ml/trustrag">TrustRAG</a></h3>
+      <p>Local RAG for large PDFs: finds every page containing a phrase, and answers questions with a local LLM (Ollama). Each answer is checked automatically: any passage the model presents as a quote must appear word for word in the retrieved pages, so reworded or invented quotes get flagged.</p>
+      <p>
+        <code>retrieval hit@6 10/10</code> <code>32 tests</code> <code>runs offline</code><br/>
+        Ollama · SQLite FTS5 / BM25 · pypdf · pytest
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h3>Compressor stall detection · 1D CNN</h3>
       <p>Early-warning classifier for an axial compressor: a compact 1D CNN that tells stable operation from stall in pressure-sensor time series (548 recordings, 1,400 time steps each). Three Conv1D blocks and global average pooling keep it at 3,377 parameters, small enough to generalise from little data. Applied Deep Learning in Engineering, TU Berlin.</p>
       <p>
@@ -80,7 +88,7 @@ Recent work covers a real-time voice agent built on LLMs, vision for a robot arm
   </picture>
 </p>
 
-**LLM apps:** Claude API · tool use · structured outputs · streaming · speech-to-text and text-to-speech (Deepgram, ElevenLabs) · evals
+**LLM apps:** Claude API · tool use · structured outputs · streaming · RAG with local models (Ollama) · speech-to-text and text-to-speech (Deepgram, ElevenLabs) · evals
 
 **ML & vision:** YOLO · ConvNeXt / ResNet / EfficientNet · Weights & Biases · Hydra · SLURM / HPC
 
