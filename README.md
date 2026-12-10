@@ -41,7 +41,7 @@ MSc Biomedical Engineering · TU Berlin
   </picture>
 </p>
 
-| | |
+| Area | Tools |
 |---|---|
 | **LLM apps** | Claude API · tool use · structured outputs · streaming · RAG with Ollama · Deepgram · ElevenLabs · evals |
 | **ML & vision** | YOLO · ConvNeXt · ResNet · EfficientNet · Weights & Biases · Hydra · SLURM / HPC |
