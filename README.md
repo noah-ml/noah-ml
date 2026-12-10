@@ -35,9 +35,9 @@ MSc Biomedical Engineering · TU Berlin
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,fastapi,docker,cloudflare,sqlite,ros,linux,git&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,fastapi,docker,cloudflare,sqlite,ros,linux,git&theme=light" />
-    <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,fastapi,docker,cloudflare,sqlite,ros,linux,git&theme=dark" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV, FastAPI, Docker, Cloudflare, SQLite, ROS, Linux, Git" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Ctensorflow%2Csklearn%2Copencv%2Cfastapi%2Cdocker%2Ccloudflare%2Csqlite%2Cros%2Clinux%2Cgit&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Ctensorflow%2Csklearn%2Copencv%2Cfastapi%2Cdocker%2Ccloudflare%2Csqlite%2Cros%2Clinux%2Cgit&theme=light" />
+    <img src="https://skillicons.dev/icons?i=py%2Cpytorch%2Ctensorflow%2Csklearn%2Copencv%2Cfastapi%2Cdocker%2Ccloudflare%2Csqlite%2Cros%2Clinux%2Cgit&theme=dark" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV, FastAPI, Docker, Cloudflare, SQLite, ROS, Linux, Git" />
   </picture>
 </p>
 
