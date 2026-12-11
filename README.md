@@ -17,7 +17,7 @@ MSc Biomedical Engineering · TU Berlin
 ## Featured: Mila, a voice agent for founder calls
 
 <a href="https://github.com/noah-ml/unfuture-voice-agent">
-  <img src="https://raw.githubusercontent.com/noah-ml/unfuture-voice-agent/main/docs/images/call-dark.png" alt="Mila during a live call: transcript, topic chips and the speaking orb">
+  <img src="https://raw.githubusercontent.com/noah-ml/unfuture-voice-agent/main/docs/images/conversation-dark.png" alt="Mila during a live call: transcript, topic chips and the speaking orb">
 </a>
 
 A browser voice agent that runs the first call with startup founders. It listens, asks about six topics, follows up
