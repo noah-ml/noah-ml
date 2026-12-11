@@ -14,6 +14,18 @@ MSc Biomedical Engineering · TU Berlin
 
 <br/>
 
+## Featured: Mila, a voice agent for founder calls
+
+<a href="https://github.com/noah-ml/unfuture-voice-agent">
+  <img src="https://raw.githubusercontent.com/noah-ml/unfuture-voice-agent/main/docs/images/call-dark.png" alt="Mila during a live call: transcript, topic chips and the speaking orb">
+</a>
+
+A browser voice agent that runs the first call with startup founders. It listens, asks about six topics, follows up
+once when an answer stays vague, and saves a structured summary. ~1.7 s median from the founder's last word to Mila's
+first sound · 116 automated tests · live on Render with Cloudflare D1.
+
+**[→ Code, architecture and tests](https://github.com/noah-ml/unfuture-voice-agent)**
+
 ## What I work on
 
 | LLM apps & agents | Computer vision | ML research |
@@ -24,7 +36,7 @@ MSc Biomedical Engineering · TU Berlin
 
 | Project | What it does | Result | Built with |
 |---|---|---|---|
-| **Mila** · voice agent | Holds structured interviews in German or English: speech-to-text → Claude → text-to-speech, with a background model that tracks a checklist and saves the result by tool call | ~1.8 s response · 116 tests · deployed | FastAPI · WebSockets · Docker · Cloudflare D1 |
+| **[Mila](https://github.com/noah-ml/unfuture-voice-agent)** · voice agent | Runs first calls with startup founders in German or English: Deepgram speech-to-text → Claude Haiku → ElevenLabs voice, while Claude Sonnet tracks a six-topic checklist and saves the result by tool call | ~1.7 s median response · 116 tests · deployed | FastAPI · WebSockets · React · Docker · Cloudflare D1 |
 | **TrustRAG** · local RAG | Searches large PDF documents for passages and phrases and answers with a local LLM; documents never leave the machine | Runs fully offline | Python · Ollama · Llama 3.2 |
 | **[mammo-iq-metrics](https://github.com/noah-ml/mammo-iq-metrics)** · MSc thesis, PTB | Measures how classifiers degrade under noise, blur, contrast, compression and resolution loss, at six severities on 20,000 mammograms | 9 models · 31 variants per image · [code](https://doi.org/10.5281/zenodo.22704988) and [data](https://doi.org/10.5281/zenodo.22704688) on Zenodo | PyTorch · SLURM (HPC) |
 | **[mammo-convnext-birads45](https://github.com/noah-ml/mammo-convnext-birads45)** | ConvNeXt-Tiny fine-tuned in two phases for a heavily imbalanced dataset (5 % positives) | AUC 0.84 · specificity 0.92 on the official VinDr-Mammo test split | PyTorch |
